@@ -1,0 +1,9 @@
+{
+  "item.footballmod.football": "Football",
+  "item.footballmod.pitch_builder": "Pitch Builder",
+  "item.footballmod.bot": "Football Bot",
+  "message.footballmod.goal": "GOAL!  You %s - %s Opponent",
+  "message.footballmod.creative_only": "The pitch builder works in Creative mode only",
+  "entity.footballmod.football": "Football",
+  "entity.footballmod.bot": "Football Bot"
+}

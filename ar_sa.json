@@ -1,0 +1,9 @@
+{
+  "item.footballmod.football": "كرة القدم",
+  "item.footballmod.pitch_builder": "صانع الملعب",
+  "item.footballmod.bot": "بوت كرة القدم",
+  "message.footballmod.goal": "هدف!  أنت %s - %s الخصم",
+  "message.footballmod.creative_only": "صانع الملعب يعمل في الوضع الإبداعي فقط",
+  "entity.footballmod.football": "كرة القدم",
+  "entity.footballmod.bot": "بوت كرة القدم"
+}

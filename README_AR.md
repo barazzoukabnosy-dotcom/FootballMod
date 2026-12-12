@@ -13,12 +13,12 @@
    - Windows: `gradle build`
    - Linux/macOS: `gradle build`
 4. ستجد ملف المود داخل:
-   `build/libs/footballmod-1.0.0.jar`
+   `build/libs/footballmod-2.0.0.jar`
 
 ## تشغيله في SKlauncher
 1. شغّل Minecraft 1.20.1 مع Forge 47.2.0 مرة واحدة.
 2. افتح مجلد اللعبة ثم مجلد `mods`.
-3. انسخ ملف `footballmod-1.0.0.jar` إلى `mods`.
+3. انسخ ملف `footballmod-2.0.0.jar` إلى `mods`.
 4. شغّل ملف تعريف Forge في SKlauncher.
 
 **ملاحظة:** هذا الملف المضغوط هو مشروع المصدر الجاهز للبناء، وليس ملف JAR مبنيًا مسبقًا. يجب تنفيذ `gradle build` لإنشاء JAR.
