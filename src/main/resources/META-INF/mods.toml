@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="footballmod"
+version="1.0.0"
+displayName="Football Mod"
+authors="Abnosy"
+description='''
+Adds a throwable football to Minecraft.
+Right-click with the football to kick it.
+'''
+
+[[dependencies.footballmod]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.footballmod]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
